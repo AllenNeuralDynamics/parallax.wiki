@@ -1,11 +1,13 @@
 This procedure generates a stereo camera calibration by moving a probe through a set of known points, and prompting the user to identify the probe tip in each camera view.
 
-1. In the main window, right click on each view port and select the camera for that view (Right Click -> Parallax -> Camera)
+### Instructions
+
+1. In the main window, right-click on each view port and select the camera for that view (Right Click -> Parallax -> Camera)
 2. Ensure that the probe is within each camera's field of view, and in good focus. If you need to move the probe to achieve this, you can do so via the Stage Control Panel.
 3. In the Calibration Panel, click "Start". This will open the "Calibration Routine Parameters" dialog.
 4. Fill out the dialog with your chosen settings:
     a. Stage: the stage (identified by serial number) that the routine will control
-    b. Resolution: the stage will be moved through a cubical lattice, with _n_ points along a side - "resolution" here refers to _n_. Being a cubical lattice, the number of calibration points is _n^3_. The default value of 3 will yield 27 calibration points.
+    b. Resolution: the stage will be moved through a cubical lattice, with _n_ points along a side - "resolution" here refers to _n_. Being a cubical lattice, the number of calibration points is _n<sup>3</sup>_. The default value of 3 will yield 27 calibration points.
     c. Extent: the side length, in microns, of the cubical lattice
     d. Origin: the center of the cubical lattice (in probe coordinates). You can set this to the current stage position by clicking "set current position as origin"
     e. Coordinate System: this is a string that will name the coordinate system of the resulting calibration. By default it is populated with the serial number of the stage.
