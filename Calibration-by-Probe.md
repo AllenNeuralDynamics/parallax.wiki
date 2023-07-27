@@ -7,17 +7,17 @@ This procedure generates a stereo camera calibration by moving a probe through a
 3. In the Calibration Panel, click "Start". This will open the "Calibration Routine Parameters" dialog.
 4. Fill out the dialog with your chosen settings:
 
-    a. Stage: the stage (identified by serial number) that the routine will control
+    a. **Stage**: the stage (identified by serial number) that the routine will control
 
-    b. Resolution: the stage will be moved through a cubical lattice, with _n_ points along a side - "resolution" here refers to _n_. Being a cubical lattice, the number of calibration points is _n<sup>3</sup>_. The default value of 3 will yield 27 calibration points.
+    b. **Resolution**: the stage will be moved through a cubical lattice, with _n_ points along a side - "resolution" here refers to _n_. Being a cubical lattice, the number of calibration points is _n<sup>3</sup>_. The default value of 3 will yield 27 calibration points.
 
-    c. Extent: the side length, in microns, of the cubical lattice
+    c. **Extent**: the side length, in microns, of the cubical lattice
 
-    d. Origin: the center of the cubical lattice (in probe coordinates). You can set this to the current stage position by clicking "set current position as origin"
+    d. **Origin**: the center of the cubical lattice (in probe coordinates). You can set this to the current stage position by clicking "set current position as origin"
 
-    e. Coordinate System: this is a string that will name the coordinate system of the resulting calibration. By default it is populated with the serial number of the stage.
+    e. **Coordinate System**: this is a string that will name the coordinate system of the resulting calibration. By default it is populated with the serial number of the stage.
 
-    f. Provide Intrinsics: by default, the procedure will do a calibration without guessing at the initial intrinsics. If you have a set of intrinsic parameters - for example from the Checkerboard Tool (mono) - then you can load them here.
+    f. **Provide Intrinsics**: by default, the procedure will do a calibration without guessing at the initial intrinsics. If you have a set of intrinsic parameters - for example from the Checkerboard Tool (mono) - then you can load them here.
 
 5. Click "Start Calibration Routine"
 6. The routine will move the probe to the first calibration point, then print a message in the Message Log. Select the probe tip in both camera views (left click), then press "C" to continue.
