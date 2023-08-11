@@ -4,4 +4,5 @@ Parallax is a software GUI designed to aid in electrophysiology recordings using
 
 This wiki serves as user documentation for the Parallax software. Feel free to explore the user guides within, or get started with one of the tutorials below:
 
-* Tutorial: 
+* Tutorial: [Calibration by Probe](https://github.com/AllenNeuralDynamics/parallax/wiki/Calibration-by-Probe)
+* Tutorial: [Calibration by Checkerboard (stereo)](https://github.com/AllenNeuralDynamics/parallax/wiki/Calibration-by-Checkerboard-(stereo))
