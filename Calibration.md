@@ -1,4 +1,4 @@
-A calibration in Parallax is a data object that represents the intrinsic and extrinsic parameters of a stereo camera pair, plus metadata. A calibration is generated from a set of calibration points - correspondence points between object-space (3D) and stereo-image-space (4D). Once a calibration has been generated, it can be used to convert image points in the camera views to 3D object coordinates.
+A _calibration_ in Parallax is a data object that represents the intrinsic and extrinsic parameters of a stereo camera pair, plus metadata. A calibration is generated from a set of calibration points - correspondence points between object-space (3D) and stereo-image-space (4D). Once a calibration has been generated, it can be used to convert image points in the camera views to 3D object coordinates.
 
 Calibrations can be saved and loaded as Python [Python pickle files](https://docs.python.org/3/library/pickle.html).
 
