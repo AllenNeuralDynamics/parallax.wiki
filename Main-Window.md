@@ -36,7 +36,27 @@ The button at the bottom with the red "stop sign" icon is the Halt button. Click
 
 The "crosshairs" icon at the top of the dialog is a drag-and-drop widget (drop only) for coordinate values. See [Drag-and-drop Coordinates](drag-and-drop) for more details.
 
-The "Retract" button at the bottom-right of the Control Panel will retract the probe to position (Z=0), keeping the X and Z axes the same.
+The "Retract" button at the bottom-right of the Control Panel will retract the probe to position (Z=0), keeping the X and Y axes the same.
+
+The stage can be "jogged" (moved in small increments) by rolling the mouse wheel up/down (increase/decrease position value) over the X,Y, and Z axis coordinate labels. Three jog increments are supported:
+
+* Standard Jog (mouse wheel, unmodified) - default value 50 um
+* Fine Jog (Control + mouse wheel) - default value 10 um
+* Coarse Jog (Shift + mouse wheel) - default value 250 um
+
+The values can be changed in the Stage Settings Dialog, which is launched by clicking the "gear" icon in the Stage Control Panel:
+
+![stage_settings](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/c80d6b9b-5195-4804-bdfc-95cffca4971c)
+
+This settings dialog allows you to view and set various settings for stage control, on a per-stage basis:
+
+* Closed-loop speed: The speed of the motion for this stage. 3 speeds are reported, one for each axis, but the application enforces that all 3 speeds are equal when setting this parameter. Units are in native New Scale steps per second.
+* Default Jog Increment (standard jog) in microns
+* Control-Jog Increment (fine jog) in microns
+* Shift-Jog Increment (coarse jog) in micons
+* Z-safe position: this is the Z-position (in microns) from or to which any user-initiated move-to-target command (not including jogs with the mouse wheel) will trigger a "safe move". It should be set at a position which is clear of any obstacles to the probe.
+
+The "Calibrate PID Frequency" button at the bottom of the Settings Dialog will instruct the stage to calibrate the frequency of its PID loop. This may be necessary if you find the stage getting stuck in a bad feedback loop (jittering back and forth and making noise). WARNING: The PID calibration will cause the stage to briefly but quickly move over a distance of ~250 um while it sweeps through PID frequencies. It's important that the probe is clear of any obstacles before performing this calibration.
 
 ## Calibration Panel
 
