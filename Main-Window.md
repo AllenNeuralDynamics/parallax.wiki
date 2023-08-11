@@ -1,4 +1,4 @@
-_This page is up-to-date as of Parallax version 0.28.1_
+_This page is up-to-date as of Parallax version 0.28.2_
 
 When Parallax first starts up, you'll see the Main Window, shown below.
 
