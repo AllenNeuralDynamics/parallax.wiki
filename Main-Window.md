@@ -62,10 +62,10 @@ The most recently computed triangulation result will be available as [drag-and-d
 
 Clicking the Start button at the bottom-right will initiate the probe [calibration procedure](Calibration-by-Probe).
 
-## Transform Widget
+## Transform Panel
 
-Just below the Calibration Panel, you'll see the Transform Panel:
+Just below the Calibration Panel, you'll find the Transform Panel:
 
 ![transform_panel](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/682ec5ef-3cf0-47f8-afa1-8d573dd62bb2)
 
-Similar to the Calibration Panel, the Transform Panel allows you to load and save [transforms](transforms) from/into the application. 
+Similar to the Calibration Panel, the Transform Panel allows you to load and save [transforms](transforms) from/into the application. To generate a new transform, click the "Generate" button. This will launch the [Rigid Body Transform Tool]() - see that page for details on how to generate a transform.
