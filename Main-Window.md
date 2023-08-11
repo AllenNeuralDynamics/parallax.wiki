@@ -38,13 +38,13 @@ The "crosshairs" icon at the top of the dialog is a drag-and-drop widget (drop o
 
 The "Retract" button at the bottom-right of the Control Panel will retract the probe to position (Z=0), keeping the X and Z axes the same.
 
-### Calibration Panel
+## Calibration Panel
 
 In the center of the Main Window, you will find the Calibration Panel:
 
 ![calibration_panel](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/707e2f80-3918-47fb-bc6f-ad75ba4a0a87)
 
-This section allows you to load, save, inspect, edit, generate, or use (triangulate) [calibrations](https://github.com/AllenNeuralDynamics/parallax/wiki/Calibration). To load a calibration into the application, click Load and select the calibration file (extension .pkl). This will populate the dropdown menu with the loaded calibration; you can have several calibrations loaded simultaneously, but only one will be active at any time.
+This section allows you to load, save, inspect, edit, generate, or use (triangulate) [calibrations](calibrations). To load a calibration into the application, click Load and select the calibration file (extension .pkl). This will populate the dropdown menu with the loaded calibration; you can have several calibrations loaded simultaneously, but only one will be active at any time.
 
 Click the "gear" icon to open the Calibration Settings dialog:
 
@@ -68,4 +68,4 @@ Just below the Calibration Panel, you'll see the Transform Panel:
 
 ![transform_panel](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/682ec5ef-3cf0-47f8-afa1-8d573dd62bb2)
 
-Similar to the Calibration Panel, the Transform Panel allows you to load and save transforms from/into the application.
+Similar to the Calibration Panel, the Transform Panel allows you to load and save [transforms](transforms) from/into the application. 
