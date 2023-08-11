@@ -6,7 +6,7 @@ When Parallax first starts up, you should see the Main Window, shown below.
 
 The main window consists of two View Ports (large black squares upon startup), four Stage Control Panels, the Calibration Panel, and the Transform panel, and the Message Log (white text box at the bottom). This allows you to control up to 4 probes and 2 cameras simultaneously.
 
-### View Port
+## View Port
 
 Right-clicking on a View Port will bring up a context menu. To start streaming a camera feed:
 
@@ -16,11 +16,11 @@ If you don't have any cameras plugged in, you will only see one option: MockCame
 
 ![mock_camera](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/6026b481-72e6-4ff1-96c6-f6b0958588c2)
 
-This allows you to get familiar with using the View Port: mouse wheel controls zoom, click-and-drag to pan, middle-click to home the view.
+This allows you to get familiar with using the View Port: left-click to select an image point, mouse wheel controls zoom, click-and-drag to pan, middle-click to home the view.
 
 The View Port widget shows up in many features of Parallax, so it has its own documentation page with more details [here](todo).
 
-### Control Panel
+## Control Panel
 
 The Control Panel allows you to control a probe translation stage. To select a stage, click the drop-down menu and choose the serial number of the stage you want to control. Once a stage is selected, the Control Panel will begin to show the coordinates of the X, Y, and Z axes of the stage in microns:
 
@@ -34,7 +34,7 @@ The Target Dialog allows you to enter the X, Y, and Z coordinates of your target
 
 The button at the bottom with the red "stop sign" icon is the Halt button. Clicking it will immediately halt this stage (and only this stage, see [Halting](todo) for more details). Another Halt button with identical functionality is included on the Control Panel itself (rightmost button).
 
-The "crosshairs" icon at the top of the dialog is a drag-and-drop widget for coordinate values. See Drag-and-drop Coordinates for more details.
+The "crosshairs" icon at the top of the dialog is a drag-and-drop widget (drop only) for coordinate values. See [Drag-and-drop Coordinates](drag-and-drop) for more details.
 
 The "Retract" button at the bottom-right of the Control Panel will retract the probe to position (Z=0), keeping the X and Z axes the same.
 
@@ -52,6 +52,20 @@ Click the "gear" icon to open the Calibration Settings dialog:
 
 Here, you can inspect (and for some fields, edit) the parameters of the active calibration. Parameters are organized into four tabs: General, Statistics (for the statistics of the reconstruction error), Intrinsics, and Extrinsics.
 
+Clicking the Triangulate button will Triangulate the image points selected in the View Ports; the results will be reported (in microns) in the message log:
 
+![triangulation_msglog](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/029dccac-13a7-4d1d-9e14-e4fbd96e2abd)
 
+If you haven't selected an image point in both frames, you will get a warning message instead.
 
+The most recently computed triangulation result will be available as [drag-and-drop coordinates] from the empty space in the Calibration Panel widget.
+
+Clicking the Start button at the bottom-right will initiate the probe [calibration procedure](Calibration-by-Probe).
+
+## Transform Widget
+
+Just below the Calibration Panel, you'll see the Transform Panel:
+
+![transform_panel](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/682ec5ef-3cf0-47f8-afa1-8d573dd62bb2)
+
+Similar to the Calibration Panel, the Transform Panel allows you to load and save transforms from/into the application.
