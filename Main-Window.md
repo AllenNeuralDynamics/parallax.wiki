@@ -1,6 +1,6 @@
 _This page is up-to-date as of Parallax version 0.28.1_
 
-When Parallax first starts up, you should see the Main Window, shown below.
+When Parallax first starts up, you'll see the Main Window, shown below.
 
 ![main_window](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/2b877173-ede6-4824-8560-c5f5308e29c0)
 
