@@ -56,7 +56,7 @@ This settings dialog allows you to view and set various settings for stage contr
 * Shift-Jog Increment (coarse jog) in micons
 * Z-safe position: this is the Z-position (in microns) from or to which any user-initiated move-to-target command (not including jogs with the mouse wheel) will trigger a "safe move". It should be set at a position which is clear of any obstacles to the probe.
 
-The "Calibrate PID Frequency" button at the bottom of the Settings Dialog will instruct the stage to calibrate the frequency of its PID loop. This may be necessary if you find the stage getting stuck in a bad feedback loop (jittering back and forth and making noise). WARNING: The PID calibration will cause the stage to briefly but quickly move over a distance of ~250 um while it sweeps through PID frequencies. It's important that the probe is clear of any obstacles before performing this calibration.
+The "Calibrate PID Frequency" button at the bottom of the Settings Dialog will instruct the stage to calibrate the frequency of its PID loop. This may be necessary if you find the stage getting stuck in a bad feedback loop (jittering back and forth and making noise). **WARNING:** The PID calibration will cause the stage to briefly but quickly move over a distance of ~250 um while it sweeps through PID frequencies. It's important that the probe is clear of any obstacles before performing this calibration.
 
 ## Calibration Panel
 
