@@ -44,6 +44,14 @@ In the center of the Main Window, you will find the Calibration Panel:
 
 ![calibration_panel](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/707e2f80-3918-47fb-bc6f-ad75ba4a0a87)
 
-This section allows you to load, save, inspect, edit, generate, or use (triangulate) calibrations.
+This section allows you to load, save, inspect, edit, generate, or use (triangulate) [calibrations](https://github.com/AllenNeuralDynamics/parallax/wiki/Calibration). To load a calibration into the application, click Load and select the calibration file (extension .pkl). This will populate the dropdown menu with the loaded calibration; you can have several calibrations loaded simultaneously, but only one will be active at any time.
+
+Click the "gear" icon to open the Calibration Settings dialog:
+
+![calibration_settings](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/03a04616-9c67-4cba-a4dd-dad5d7fcde6c)
+
+Here, you can inspect (and for some fields, edit) the parameters of the active calibration. Parameters are organized into four tabs: General, Statistics (for the statistics of the reconstruction error), Intrinsics, and Extrinsics.
+
+
 
 
