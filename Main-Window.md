@@ -24,12 +24,26 @@ The View Port widget shows up in many features of Parallax, so it has its own do
 
 The Control Panel allows you to control a probe translation stage. To select a stage, click the drop-down menu and choose the serial number of the stage you want to control. Once a stage is selected, the Control Panel will begin to show the coordinates of the X, Y, and Z axes of the stage in microns:
 
-(screenshot: stage coordinates)
+![motor_coordinates](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/71336379-5e61-42f1-9bc7-34b49762a070)
 
 To move the stage to a prescribed position, click the second button with the "cross hairs" icon to launch the Target Dialog, shown below
 
-(screenshot: Target Dialog)
+![target_dialog](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/f9380106-a501-43bf-95da-1004e52d5b7c)
 
+The Target Dialog allows you to enter the X, Y, and Z coordinates of your target location. Clicking "Move" will move the probe stage through a [safe move](todo) to that location. Clicking "Randomize" will populate the coordinate values with random values (this is useful if, for example, you want to test out your triangulations, or introduce noise into your manual targeting prodecure to reduce bias).
 
+The button at the bottom with the red "stop sign" icon is the Halt button. Clicking it will immediately halt this stage (and only this stage, see [Halting](todo) for more details). Another Halt button with identical functionality is included on the Control Panel itself (rightmost button).
+
+The "crosshairs" icon at the top of the dialog is a drag-and-drop widget for coordinate values. See Drag-and-drop Coordinates for more details.
+
+The "Retract" button at the bottom-right of the Control Panel will retract the probe to position (Z=0), keeping the X and Z axes the same.
+
+### Calibration Panel
+
+In the center of the Main Window, you will find the Calibration Panel:
+
+![calibration_panel](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/707e2f80-3918-47fb-bc6f-ad75ba4a0a87)
+
+This section allows you to load, save, inspect, edit, generate, or use (triangulate) calibrations.
 
 
