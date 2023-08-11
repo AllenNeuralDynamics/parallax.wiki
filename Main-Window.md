@@ -68,4 +68,10 @@ Just below the Calibration Panel, you'll find the Transform Panel:
 
 ![transform_panel](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/682ec5ef-3cf0-47f8-afa1-8d573dd62bb2)
 
-Similar to the Calibration Panel, the Transform Panel allows you to load and save [transforms](transforms) from/into the application. To generate a new transform, click the "Generate" button. This will launch the [Rigid Body Transform Tool]() - see that page for details on how to generate a transform.
+Similar to the Calibration Panel, the Transform Panel allows you to load and save [transforms](transforms) from/into the application. Several transforms can be loaded simultaneously, but only one is active at time (selected from the drop-down menu at the top-left). To generate a new transform, click the "Generate" button. This will launch the [Rigid Body Transform Tool](Rigid-Body-Transform-Tool) - see that page for details on how to generate a transform.
+
+Clicking the Apply button will launch a non-modal dialog to assist in mapping coordinates bidirectionally through the active transform:
+
+![apply_transform](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/c6f2170f-6e3e-40fc-a41a-0049d3fd8431)
+
+The left side represents the "from" coordinate system, while the right side represents the "to" system of the transform (the coordinate systems are named at the top of the dialog). Filling in the left coordinate fields (X,Y,Z) and clicking "map forward" will apply the transform directly, and auto-populate the right coordinate fields. To apply the inverse transform, fill in the right coordinate fields and click "map inverse" to auto-populate the left fields. Both coordinate widgets are endowed with [drag-and-drop coordinate](drag-and-drop-coordinates) functionality, so results can be easily transferred to/form other widgets in Parallax.
