@@ -33,11 +33,19 @@ Press "C" on your keyboard to continue the Accuracy Test routine. At each point,
 
 ## Analyzing an Accuracy Test
 
-To analyze the data from an Accuracy Test, go to the "Analyze" tab of the Accuracy Testing Tool. Click "Load" to open a file dialog, and select the Accuracy Test file you wish to analyze. Then, select the calibration you wish to assess - the drop-down menu will be auto-populated with the currently loaded calibrations. The selected calibration will be applied to the image points in the data file (i.e. they will be triangulated) and the resulting object points compared the stage positions which serve as "ground truth".
+To analyze the data from an Accuracy Test, go to the "Analyze" tab of the Accuracy Testing Tool. Click "Load" to open a file dialog, and select the Accuracy Test file you wish to analyze. Then, select the calibration you wish to assess - the drop-down menu will be auto-populated with the currently loaded calibrations from the Calibration Panel. The selected calibration will be applied to the image points in the data file (i.e. they will be triangulated) and the resulting object points compared the stage positions which serve as "ground truth".
 
 Click "Update" to update the plots:
 
 ![accutest_data](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/ff767df6-750d-40ae-956f-ab217c9b13a5)
 
 The widget shows 6 plots in a 2x3 grid. The top row shows histograms of the error values (predictions minus ground truth) for the X, Y, and Z dimensions individually (dx, dy, dz). The bottom row contains interactive 3D scatter plots with visualize the distribution of test points in 3D space. The points are colored according to their error values (again, dx, dy, dz from left to right). This can help assess whether there is a trend towards higher errors (perhaps in one dimension only) as we attempt to triangulate over various regions of the field of view.
+
+The RMS error and the maximum Euclidean error (ds = sqrt(dx^x + dy^2 + dz^2)), are shown at the bottom of the Analyze Tab:
+
+![rmsds](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/a66e7fee-f6a6-4a08-af96-c82b5e594e86)
+
+**Optional:** You may also wish to apply a [transform](transforms) to the Accuracy Test data. To do this, select a transform from the drop-down menu (it will be auto-populated with the currently loaded transforms from the Transform Panel). Then click Update; the transform will be applied to the object points output from the calibration, and then the transformed points will be compared with the ground truth. This may be necessary if your camera [calibration](calibration) is in a different coordinate system than your probe coordinates.
+
+**Hint:** By loading multiple calibrations and transforms into the Accuracy Testing tool and analyzing your test points, you can compare which combination of elements would perform best in your reconstruction pipeline.
 
