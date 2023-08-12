@@ -2,7 +2,7 @@ _This page is up-to-date as of Parallax version 0.28.2_
 
 The Rigid Body Transform Tool is used to generate a new [transform](transforms) - specifically, a [rigid body transform](https://en.wikipedia.org/wiki/Rigid_transformation) (and even more specifically, a _rototranslation_, since we are assuming all coordinate systems are right-handed). It is accessible from two places, either:
 
-`Tools > Rigid Body Transform Tool`
+`Main Window > Tools > Rigid Body Transform Tool`
 
 Or, by clicking the Generate button in the [Transform Panel](https://en.wikipedia.org/wiki/Rigid_transformation). The Rigid Body Transform window is shown below:
 
