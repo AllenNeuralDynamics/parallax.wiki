@@ -4,7 +4,7 @@ The Ruler is a simple tool for measuring the displacement and [Euclidean distanc
 
 ![ruler](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/dfcd9625-bfd2-4d90-918c-d83b8e94221f)
 
-The dialog has 3 coordinate widgets - From, To, and Displacement - each of which support [drag-and-drop coordinates](drag-and-drop-coordinates). Clicking "Calculate" computes the difference:
+The dialog has 3 coordinate widgets - From, To, and Displacement - each of which support [drag-and-drop coordinates](Drag‐and‐Drop-Coordinates). Clicking "Calculate" computes the difference:
 
 `Displacement = To - From`
 
