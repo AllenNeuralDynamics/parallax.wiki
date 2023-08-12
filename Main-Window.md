@@ -34,7 +34,7 @@ The Target Dialog allows you to enter the X, Y, and Z coordinates of your target
 
 The button at the bottom with the red "stop sign" icon is the Halt button. Clicking it will immediately halt this stage (and only this stage, see [Halting](todo) for more details). Another Halt button with identical functionality is included on the Control Panel itself (rightmost button).
 
-The "crosshairs" icon at the top of the dialog is a drag-and-drop widget (drop only) for coordinate values. See [Drag-and-drop Coordinates](drag-and-drop) for more details.
+The "crosshairs" icon at the top of the dialog is a drag-and-drop widget (drop only) for coordinate values. See [Drag-and-drop Coordinates](Drag‐and‐Drop-Coordinates) for more details.
 
 The "Retract" button at the bottom-right of the Control Panel will retract the probe to position (Z=0), keeping the X and Y axes the same.
 
