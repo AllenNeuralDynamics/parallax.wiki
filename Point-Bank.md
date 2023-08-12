@@ -16,4 +16,4 @@ Points in the Point Bank can be edited or deleted (via right-click menu) or re-o
 
 The Point Bank supports [drag-and-drop coordinates](Drag‐and‐Drop-Coordinates), so you can transfer points to/from the Stage Control Panels, the Calibration Panel, etc.
 
-Points in the Point Bank can be saved or loaded (as [Python pickle files](https://docs.python.org/3/library/pickle.html}) with the Save and Load buttons.
+Points in the Point Bank can be saved or loaded (as [Python pickle files](https://docs.python.org/3/library/pickle.html)) with the Save and Load buttons.
