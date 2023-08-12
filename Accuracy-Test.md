@@ -45,7 +45,7 @@ The RMS error and the maximum Euclidean error (`ds = sqrt(dx^2 + dy^2 + dz^2)`),
 
 ![rmsds](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/119fc0c4-2777-494c-a962-40d658fddbd8)
 
-**Optional:** You may also wish to apply a [transform](transforms) to the Accuracy Test data. To do this, select a transform from the drop-down menu (it will be auto-populated with the currently loaded transforms from the Transform Panel). Then click Update; the transform will be applied to the object points output from the calibration, and then the transformed points will be compared with the ground truth. This may be necessary if your camera [calibration](calibration) is in a different coordinate system than your probe coordinates.
+**Optional:** You may also wish to apply a [transform](transforms) to the Accuracy Test data. To do this, select a transform from the drop-down menu (it will be auto-populated with the currently loaded transforms from the Transform Panel). Then click Update; the transform will be applied to the object points output from the calibration, and then the transformed points will be compared with the ground truth. This may be necessary if your camera [calibration](calibrations) is in a different coordinate system than your probe coordinates.
 
 **Hint:** By loading multiple calibrations and transforms into the Accuracy Testing tool and analyzing your test points, you can compare which combination of elements would perform best in your reconstruction pipeline.
 
