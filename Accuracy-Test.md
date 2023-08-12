@@ -41,7 +41,7 @@ Click "Update" to update the plots:
 
 The widget shows 6 plots in a 2x3 grid. The top row shows histograms of the error values (predictions minus ground truth) for the X, Y, and Z dimensions individually (dx, dy, dz). The bottom row contains interactive 3D scatter plots with visualize the distribution of test points in 3D space. The points are colored according to their error values (again, dx, dy, dz from left to right). This can help assess whether there is a trend towards higher errors (perhaps in one dimension only) as we attempt to triangulate over various regions of the field of view.
 
-The RMS error and the maximum Euclidean error (ds = sqrt(dx^x + dy^2 + dz^2)), are shown at the bottom of the Analyze Tab:
+The RMS error and the maximum Euclidean error (`ds = sqrt(dx^2 + dy^2 + dz^2)`), are shown at the bottom of the Analyze Tab:
 
 ![rmsds](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/119fc0c4-2777-494c-a962-40d658fddbd8)
 
