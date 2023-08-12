@@ -1,6 +1,6 @@
 _``This page is up-to-date as of Parallax version 0.28.2``_
 
-An _Accuracy Test_ in Parallax is a set of correspondence points between object space (3D) and stereo image space (4D) which allows us to assess the accuracy of our calibrations and transforms. Accuracy tests can be generated, analyzed, saved and loaded using the Accuracy Testing Tool. Accuracy Tests are stored on disk as Numpy (.npy) files.
+An _Accuracy Test_ in Parallax is a set of correspondence points between object space (3D) and stereo image space (4D) which allows us to assess the accuracy of our calibrations and transforms by using the motor coordinates of our translation stage as the ground-truth object points. Accuracy tests can be generated, analyzed, saved and loaded using the Accuracy Testing Tool. Accuracy Tests are stored on disk as Numpy (.npy) files.
 
 To launch the Accuracy Testing Tool, from the Main Window, navigate to:
 
