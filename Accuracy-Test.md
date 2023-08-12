@@ -43,7 +43,7 @@ The widget shows 6 plots in a 2x3 grid. The top row shows histograms of the erro
 
 The RMS error and the maximum Euclidean error (ds = sqrt(dx^x + dy^2 + dz^2)), are shown at the bottom of the Analyze Tab:
 
-![rmsds](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/a66e7fee-f6a6-4a08-af96-c82b5e594e86)
+![rmsds](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/119fc0c4-2777-494c-a962-40d658fddbd8)
 
 **Optional:** You may also wish to apply a [transform](transforms) to the Accuracy Test data. To do this, select a transform from the drop-down menu (it will be auto-populated with the currently loaded transforms from the Transform Panel). Then click Update; the transform will be applied to the object points output from the calibration, and then the transformed points will be compared with the ground truth. This may be necessary if your camera [calibration](calibration) is in a different coordinate system than your probe coordinates.
 
