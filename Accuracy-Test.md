@@ -4,7 +4,7 @@ An _Accuracy Test_ in Parallax is a set of correspondence points between object 
 
 To launch the Accuracy Testing Tool, from the Main Window, navigate to:
 
-`Tools > Accuracy Testing Tool`
+`Main Window Tools > Accuracy Testing Tool`
 
 ![accuracy_testing_tool](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/a3874d29-c262-4138-9ea6-8fe034399b87)
 
