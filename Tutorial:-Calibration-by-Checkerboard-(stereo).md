@@ -1,3 +1,5 @@
+_This page is up-to-date as of Parallax version 0.28.2_
+
 This tutorial generates a stereo camera calibration by auto-detecting the corners of a checkerboard, saving these across multiple checkerboard poses, and then using these as calibration points.
 
 Note: Currently, the checkerboard parameters (number of rows, number of columns, square size) are fixed to those of [this reticle](https://www.microscopeworld.com/p-1429-reticle-checker-board-05mm-squares-400-total.aspx) (20 mm diameter): 19x19 corners, 500 um pitch.
