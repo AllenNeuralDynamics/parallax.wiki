@@ -16,10 +16,10 @@ To generate a new accuracy test, navigate to the "Run" tab of the Accuracy Testi
 
 This window will initiate a routine in which a stage/probe is moved through a series of random positions within some extent, stopping at each point for user input. Here you can choose the settings for this routine:
 
-* Select Stage: Select the stage you want use in the Accuracy Test, from the drop-down via serial number
-* Number of Points: The number of positions the probe will stop at. The higher the number, the more reliable your statistics will be. The default value of 100 points typically takes about 15 minutes to complete.
-* Extent: the side length of the cube which bounds the stage motion. It should be large enough to cover most of your cameras' fields of view, without extending past them.
-* Origin: the center position of the cube which bounds the stage motion. Click "Set current position as origin" to set the selected stage's current position as the center
+* **Select Stage:** Select the stage you want use in the Accuracy Test, from the drop-down via serial number
+* **Number of Points:** The number of positions the probe will stop at. The higher the number, the more reliable your statistics will be. The default value of 100 points typically takes about 15 minutes to complete.
+* **Extent:** the side length of the cube which bounds the stage motion. It should be large enough to cover most of your cameras' fields of view, without extending past them.
+* **Origin:** the center position of the cube which bounds the stage motion. Click "Set current position as origin" to set the selected stage's current position as the center
 
 When you are ready (make sure there are no obstacles for the probe to collide with!) click "Run". The application will move the stage to randomly (uniformly distributed) points within the extent, and stopping at each point with a prompt in the Message Log:
 
