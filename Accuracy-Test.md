@@ -21,7 +21,7 @@ This window will initiate a routine in which a stage/probe is moved through a se
 * **Extent:** the side length of the cube which bounds the stage motion. It should be large enough to cover most of your cameras' fields of view, without extending past them.
 * **Origin:** the center position of the cube which bounds the stage motion. Click "Set current position as origin" to set the selected stage's current position as the center
 
-When you are ready (make sure there are no obstacles for the probe to collide with!) click "Run". The application will move the stage to randomly (uniformly distributed) points within the extent, and stopping at each point with a prompt in the Message Log:
+When you are ready (make sure there are no obstacles for the probe to collide with!) click "Run". The application will move the stage to randomly (uniformly distributed) points within the extent, and stop at each point with a prompt in the Message Log:
 
 ![accutest_promt](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/f4764bff-af23-432d-8a98-4e8a13b372d9)
 
