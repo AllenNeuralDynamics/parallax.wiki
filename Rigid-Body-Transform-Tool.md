@@ -16,7 +16,7 @@ The first method involves specify correspondence points - the 3D coordinates of 
 
 To establish a set of correspondence points, first give names to the "From" and "To" coordinates systems by filling in those fields. Then, populate the coordinate fields with the X, Y, and Z coordinates from each system. Register this point by clicking the "right arrow" icon - the 6 coordinate values will disappear from the left-hand section and appear in the list in the right-hand section. You can delete an erroneous point, or clear the entire list, via the right-click menu.
 
-Another way to populate the coordinate fields is via [drag-and-drop coordinates](drag-and-drop-coordinates). This allows you to quickly register points from, for example the stage motor coordinates and triangulated camera coordinates of your probe tip location.
+Another way to populate the coordinate fields is via [drag-and-drop coordinates](Drag‐and‐Drop-Coordinates). This allows you to quickly register points from, for example the stage motor coordinates and triangulated camera coordinates of your probe tip location.
 
 Generally, the more correspondence points you provide, the more accurate your resulting transform will be (assuming your coordinates values are accurate, that is). The minimum number will depend on which transform model is being used, but generally for a rigid body transform, you'll need at least 5 correspondence points.
 
