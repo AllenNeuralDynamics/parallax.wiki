@@ -23,3 +23,9 @@ The data contained within a calibration object/file includes:
 * Reconstruction errors
     * For image-space reprojection (in pixels)
     * And for object-space triangulations (in microns)
+
+## Generating a calibration
+
+There are several different ways to generate a camera calibration in Parallax. See the tutorials below for the most commonly used procedures:
+* [Calibration by Probe](https://github.com/AllenNeuralDynamics/parallax/wiki/Tutorial:-Calibration-by-Probe)
+* [Calibration by Checkerboard](https://github.com/AllenNeuralDynamics/parallax/wiki/Tutorial:-Calibration-by-Checkerboard-(stereo))
