@@ -14,6 +14,6 @@ This opens the Point Editor, where you can set the name, coordinate system, and 
 
 Points in the Point Bank can be edited or deleted (via right-click menu) or re-ordered (via click-and-drag).
 
-The Point Bank supports [drag-and-drop coordinates](drag-and-drop-coordinates), so you can transfer points to/from the Stage Control Panels, the Calibration Panel, etc.
+The Point Bank supports [drag-and-drop coordinates](Drag‐and‐Drop-Coordinates), so you can transfer points to/from the Stage Control Panels, the Calibration Panel, etc.
 
 Points in the Point Bank can be saved or loaded (as [Python pickle files](https://docs.python.org/3/library/pickle.html}) with the Save and Load buttons.
