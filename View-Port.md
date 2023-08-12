@@ -43,6 +43,10 @@ Filters are image processing functions which convert each frame in the stream in
 * Checkerboard (fast): This uses OpenCV's [findChessboardCorners](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html) to quickly detect checkerboard corners in each frame. Good for debugging, or moving checkerboards (?), but we recommend using the smoothed version below for accuracy.
 * Checkerboard (smooth): Uses a larger convolution window and a 5-frame boxcar filter to achieve more accurate corner detection with less jitter. Much better for camera calibrations - one drawback is that the 5-frame boxcar introduces a ~1 second latency between pose updates and the settling of the corners.
 
+An example of the Checkerboard detector (smooth version) is shown below:
+
+![image](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/f99c6684-bdd9-4d92-b2b8-284aa512f9da)
+
 ## Detectors
 
 Detectors are similar to filters in that they operate in real-time on a series of video frames, but instead of generating a new frame as output, the output is the pixel coordinate of a detected object, namely the probe tip. A detector on a View Port will automatically update the position of the Pixel Cursor so that it can be used in a calibration procedure, or in triangulation.
