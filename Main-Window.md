@@ -6,7 +6,7 @@ When Parallax first starts up, you'll see the Main Window, shown below.
 
 The main window consists of two View Ports (large black squares upon startup), four Stage Control Panels, the Calibration Panel, and the Transform panel, and the Message Log (white text box at the bottom). This allows you to control up to 4 probes and 2 cameras simultaneously.
 
-## View Port
+## View Ports
 
 Right-clicking on a View Port will bring up a context menu. To start streaming a camera feed:
 
