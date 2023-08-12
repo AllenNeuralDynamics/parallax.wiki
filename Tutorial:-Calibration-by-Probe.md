@@ -1,6 +1,6 @@
-This procedure generates a stereo camera calibration by moving a probe through a set of known points, and prompting the user to identify the probe tip in each camera view.
+_This page is up-to-date as of Parallax version 0.28.1_
 
-This page is up-to-date as of Parallax version 0.28.1
+This procedure generates a stereo camera calibration by moving a probe through a set of known points, and prompting the user to identify the probe tip in each camera view.
 
 ### Instructions
 
