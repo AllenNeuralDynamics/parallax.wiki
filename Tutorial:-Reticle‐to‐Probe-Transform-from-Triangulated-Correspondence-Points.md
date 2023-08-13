@@ -90,9 +90,11 @@ Click "Save" to save the transform to disk.
 
 22. Now that you have one transform computed, let's do it again for the second. Get a new transform ready by closing and re-opening the Rigid Body Transform Tool (or you can clear the fields one-by-one). Enter new metadata:
 
-a. "From Coordinate System" : "camera"
-b. "To Coordinate System" - "probe", or "46798" (the stage serial number) if you have many probes you are calibating
-c. "Transform Name" - "camera2probe" or similar
+    a. "From Coordinate System" : "camera"
+
+    b. "To Coordinate System" - "probe", or "46798" (the stage serial number) if you have many probes you are calibrating
+
+    c. "Transform Name" - "camera2probe" or similar
 
 23. Now, place the probe into view from both cameras. If you're on the Modular Insertion System, it's a good idea to raise the Elevator slightly before doing this - that way you'll have plenty of room to move the probe clear of the reticle. Use the Stage Control Panel to roughly center the probe in both fields of view - make sure it is in good focus, too.
 
@@ -104,12 +106,17 @@ c. "Transform Name" - "camera2probe" or similar
 
 Fill in the calibration routine parameters:
 
-a. select the stage's serial from the dropdown
-b. use a resolution of 2 for 8 correspondence points (2^3 = 8)
-c. enter the spatial extent that the routine will move the probe through (6000 microns is good for our working distance)
-d. click "Set current position as origin" to grab the current stage position
-e. give a name like "dummy" to avoid confusion with your actual calibrations
-f. click "Start Calibration Routine"
+    a. select the stage's serial from the dropdown
+
+    b. use a resolution of 2 for 8 correspondence points (2^3 = 8)
+
+    c. enter the spatial extent that the routine will move the probe through (6000 microns is good for our working distance)
+
+    d. click "Set current position as origin" to grab the current stage position
+
+    e. give a name like "dummy" to avoid confusion with your actual calibrations
+
+    f. click "Start Calibration Routine"
 
 25. The routine will move the probe to its first correspondence point, and then prompt you in the message log "Highlight correspondence points and press C to continue". Zoom in on the Viewports and left-click the probe tip in both views:
 
