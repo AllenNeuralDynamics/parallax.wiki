@@ -11,9 +11,13 @@ For this tutorial you'll need:
 ## Instructions
 
 1. Set up your rig
+
     a. Mount the targeting reticle at the center of your rig. On the Modular Insertion System (MIS), this will be the headframe mount at the center of the table.
+
     b. Mount your cameras so they are pointing at the reticle. They should point from different angles - 90 degrees is ideal for triangulation accuracy, but smaller angles are also acceptable.
+
     c. Make sure the probe can be positioned so that it reaches the reticle and can navigate its extent
+
     d. Arrange a way hold the calibration checkerboard in both cameras' fields of view simultaneously, while allowing for articulation of the checkerboard through various angles. We suggest two optical posts joined with a right-angle connector.
 
 ![PXL_20230812_044219569](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/d3cb185a-5439-400a-8d27-8932c1968fa7)
