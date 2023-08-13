@@ -76,7 +76,7 @@ NOTE: In this tutorial, I will re-use the checkerboard as my targeting reticle -
 
 18. In the Rigid Body Tool again, enter the reticle coordinates of this fiducial point in the "From" coordinate fields. Then enter the triangulated coordinates in the "To" coordinate fields. Click the "right arrow" icon to register this data to your point set; it will disappear from the left panel and appear in the list on the right.
 
-HINT: you can drag-and-drop the triangulated coordinates from the Calibration Panel into the Rigid Body Transform tool.
+HINT: you can [drag-and-drop](Drag‐and‐Drop-Coordinates) the triangulated coordinates from the Calibration Panel into the Rigid Body Transform tool.
 
 19. Repeat step 18 for several fiducial points (at least 5).
 
