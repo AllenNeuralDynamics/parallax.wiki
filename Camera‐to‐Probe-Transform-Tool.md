@@ -15,7 +15,8 @@ Here, we can set the parameters of the automated trajectory that the probe will 
 * **Stage:** Which stage to drive through the automation procedure.
 * **Resolution:** The number of lattice points per dimension of the cube. 2 will lead to 8 correspondence points, 3 will lead to 27, etc.
 * **Extent:** The side length, in microns, of the cubical lattice.
-* **Origin:** The center of the cubical lattice in stage coordinates.
+* **Origin:** The center of the cubical lattice in stage coordinates. You can click "Set current position as origin" to set this from currently selected stage position.
+* **Calibration:** The calibration to be used when triangulating image points into object points for the correspondence. Make sure the calibration you're looking for has been loaded into the application from the Calibration Panel, otherwise it won't appear in the dropdown here.
 
 When ready (make sure the probe is clear of obstacles!) click "Start Automation". The probe will move to the first correspondence point, and a message will appear in the message log, e.g:
 
@@ -29,7 +30,7 @@ Here, we collect the correspondence points to be used in the transform. To add a
 
 ![Screenshot from 2023-08-30 13-52-56](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/5ae39860-f203-422c-96f6-2a6d4f343fa1)
 
-If you check the box labeled "Trigger from keyboard (T)", the widget will automatically register points triangulated via the hot key "T" (requires keyboard focus on the Main Window).
+If you check the box labeled "Trigger from keyboard (T)", the widget will automatically register points triangulated via the hot key "T" (requires keyboard focus on the Main Window) to speed up your workflow.
 
 ## "Generate Transform" Panel
 
