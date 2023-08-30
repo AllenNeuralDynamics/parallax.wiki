@@ -17,13 +17,23 @@ Here, we can set the parameters of the automated trajectory that the probe will 
 * **Extent:** The side length, in microns, of the cubical lattice.
 * **Origin:** The center of the cubical lattice in stage coordinates.
 
+When ready (make sure the probe is clear of obstacles!) click "Start Automation". The probe will move to the first correspondence point, and a message will appear in the message log, e.g:
+
+`Registration point 1 (of 8) reached: [5500.500000, 5499.500000, 1000.000000]`
+
 ## "Correspondence" Panel
 
-Here, we collect the correspondence points to be used in the transform. 
+Here, we collect the correspondence points to be used in the transform. To add a correspondence point, simply click-to-select the probe tip in both view ports in the Main Window, and then click "Register Points and Continue" in the Correspondence Panel:
+
+![Screenshot from 2023-08-30 13-52-26](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/8ca96cb6-dd17-47f7-ac2d-909329f7cfe5)
+
+![Screenshot from 2023-08-30 13-52-56](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/5ae39860-f203-422c-96f6-2a6d4f343fa1)
+
+If you check the box labeled "Trigger from keyboard (T)", the widget will automatically register points triangulated via the hot key "T" (requires keyboard focus on the Main Window).
 
 ## "Generate Transform" Panel
 
-Here, we can enter some metadata and generate the transform:
+Once we've collected enough correspondence points (at least 8 are recommended), we can enter some metadata and generate the transform:
 
 * **Name:** The name to associate with the transform. Auto-populated with timestamp.
 * **"From" Coordinates:** The name of the coordinate system that we are transforming _from_. Auto-populated as "camera".
