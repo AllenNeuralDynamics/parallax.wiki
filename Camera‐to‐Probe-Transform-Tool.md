@@ -28,7 +28,7 @@ Here, we collect the correspondence points to be used in the transform. To add a
 
 ![Screenshot from 2023-08-30 13-52-26](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/8ca96cb6-dd17-47f7-ac2d-909329f7cfe5)
 
-![Screenshot from 2023-08-30 13-52-56](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/5ae39860-f203-422c-96f6-2a6d4f343fa1)
+![Screenshot from 2023-08-30 14-14-53](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/1dd1747a-01f8-43f1-a499-88ae364f9142)
 
 If you check the box labeled "Trigger from keyboard (C)", the routine will automatically register points and continue when the hot key "C" is pressed (requires keyboard focus on the Main Window).
 
