@@ -4,7 +4,7 @@ The Camera-to-Probe Transform Tool streamlines the process of registering corres
 
 `Main Window > Tools > Transforms > Camera-to-Probe Transform Tool`
 
-![Screenshot from 2023-08-30 13-37-20](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/ff093c85-8066-4a03-8ffa-200dda267ef5)
+![Screenshot from 2023-08-30 14-13-11](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/514041a3-b433-45f0-a581-58c92481178a)
 
 This window is divided into three panels:
 
@@ -30,7 +30,7 @@ Here, we collect the correspondence points to be used in the transform. To add a
 
 ![Screenshot from 2023-08-30 13-52-56](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/5ae39860-f203-422c-96f6-2a6d4f343fa1)
 
-If you check the box labeled "Trigger from keyboard (T)", the widget will automatically register points triangulated via the hot key "T" (requires keyboard focus on the Main Window) to speed up your workflow.
+If you check the box labeled "Trigger from keyboard (C)", the routine will automatically register points and continue when the hot key "C" is pressed (requires keyboard focus on the Main Window).
 
 ## "Generate Transform" Panel
 
