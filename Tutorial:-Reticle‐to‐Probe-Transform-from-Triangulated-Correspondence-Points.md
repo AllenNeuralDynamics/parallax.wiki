@@ -88,49 +88,35 @@ HINT: you can [drag-and-drop](Drag‐and‐Drop-Coordinates) the triangulated co
 
 Click "Save" to save the transform to disk.
 
-22. Now that you have one transform computed, let's do it again for the second. Get a new transform ready by closing and re-opening the Rigid Body Transform Tool (or you can clear the fields one-by-one). Enter new metadata:
+22. Now that you've generated the reticle-to-camera transform, the next step is to generate the camera-to-probe transform. This can be done manually using the Rigid Body Transform tool like we did before, but for the camera-to-probe transform, Parallax offers a [special tool](Camera‐to‐Probe-Transform-Tool) to streamline the process. Open this tool by clicking `Tools > Transforms > Camera-to-Probe Transform Tool` in the Main Window:
 
-    a. "From Coordinate System" : "camera"
+![cpt](https://user-images.githubusercontent.com/1569715/264475415-514041a3-b433-45f0-a581-58c92481178a.png)
 
-    b. "To Coordinate System" - "probe", or "46798" (the stage serial number) if you have many probes you are calibrating
+23. In the Automation Panel of the Camera-to-Probe Transform tool, set the automation parameters:
 
-    c. "Transform Name" - "camera2probe" or similar
+* **Stage:** Which stage to drive through the automation procedure.
+* **Resolution:** The number of lattice points per dimension of the cube. 2 will lead to 8 correspondence points, 3 will lead to 27, etc.
+* **Extent:** The side length, in microns, of the cubical lattice.
+* **Origin:** The center of the cubical lattice in stage coordinates. You can click "Set current position as origin" to set this from currently selected stage position.
+* **Calibration:** The calibration to be used when triangulating image points into object points for the correspondence.
 
-23. Now, place the probe into view from both cameras. If you're on the Modular Insertion System, it's a good idea to raise the Elevator slightly before doing this - that way you'll have plenty of room to move the probe clear of the reticle. Use the Stage Control Panel to roughly center the probe in both fields of view - make sure it is in good focus, too.
+When ready (make sure the probe is clear of obstacles!) click "Start Automation". The probe will move to the first correspondence point, and a message will appear in the message log, e.g:
 
-![probe_centered](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/da962dcd-f539-4f4f-a60f-fa1ea5ac8749)
+`Registration point 1 (of 8) reached: [5500.500000, 5499.500000, 1000.000000]`
 
-24. We will use the probe calibration routine to maneuver the probe through the correspondence points for the next transform. You can maneuver it manually, but this is more convenient. From the Calibration Panel, click "Start"; this will launch the dialog for the calibration routine:
+24. In the Main Window, click-to-select the probe tip in both view ports in the Main Window, and then click "Register Points and Continue" in the Correspondence Panel of the Camera-to-Probe Transform Tool:
 
-![cal_dialog](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/1c70fe8a-1d16-495f-817f-c77b475ff58a)
+![Screenshot from 2023-08-30 13-52-26](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/8ca96cb6-dd17-47f7-ac2d-909329f7cfe5)
 
-Fill in the calibration routine parameters:
+![Screenshot from 2023-08-30 14-14-53](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/1dd1747a-01f8-43f1-a499-88ae364f9142)
 
-    a. select the stage's serial from the dropdown
+If you check the box labeled "Trigger from keyboard (C)", the routine will automatically register points and continue when the hot key "C" is pressed (requires keyboard focus on the Main Window).
 
-    b. use a resolution of 2 for 8 correspondence points (2^3 = 8)
+Repeat until the automation procedure is complete (or, you can cancel prematurely).
 
-    c. enter the spatial extent that the routine will move the probe through (6000 microns is good for our working distance)
+25. Once you've collected enough correspondence points (at least 8 is recommended), go to the "Generate Transform" panel of the Camera-to-Probe tool, fill in your transform metadata and click "Generate". The transform will be added to the the dropdown menu in the Transform Panel of the Main Window, and from there you can save the transform to disk.
 
-    d. click "Set current position as origin" to grab the current stage position
-
-    e. give a name like "dummy" to avoid confusion with your actual calibrations
-
-    f. click "Start Calibration Routine"
-
-25. The routine will move the probe to its first correspondence point, and then prompt you in the message log "Highlight correspondence points and press C to continue". Zoom in on the Viewports and left-click the probe tip in both views:
-
-![probe_tips](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/e800f80c-daaf-473b-8ee6-3ab10b67b3d6)
-
-Don't press C yet; first you want to triangulate that image point. Click Triangulate (or press T) - you should see the triangulated value reported in the message log.
-
-26. Enter the triangulated coordinates into the "From" fields of the Rigid Body Transform Tool (or, drag and drop from the Calibration Panel). Enter the stage's motor coordinates into the "To" fields (or, drag and drop from the Stage Control Panel). Click the right-arrow to register this point.
-
-27. Repeat Steps 25 and 26 for all 8 correspondence points.
-
-28. Click "Generate Transform"
-
-29. Now, go to the "From Composition" tab of the Rigid Body tool. Select your first transform "reticle2camera", and click Add. Then select your second transform "camera2probe" and click Add. Give the composited transform a name (perhaps "reticle2probe") and click Generate. The newly transform will appear in the Transform Panel. Click "Save" there to save it to disk.
+29. Now, go to the "From Composition" tab of the Rigid Body tool. Select your first transform "reticle2camera", and click Add. Then select your second transform "camera2probe" and click Add. Give the composited transform a name (perhaps "reticle2probe") and click Generate. The newly generated transform will appear in the Transform Panel. Click "Save" there to save it to disk.
 
 30. That's it! You've generated a coordinate transform from reticle coordinates to probe coordinates. To test it, make sure it is selected in the Transform Panel, and click Apply. This will open a new window that you can use to transform between the two systems.
 
