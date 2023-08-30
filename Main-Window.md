@@ -107,6 +107,8 @@ Here you can view the [transform parameters and metadata](Transforms). Clicking 
 * rmse: RMS error over the correspondence points
 * dproj: RMS variation of the projected correspondence points while performing the "remove one point and recalculate" operation
 
+_Note: These parameters follow the convention `x' = R(x + t)` for Euclidean transforms._
+
 Clicking the "Apply" button will launch a non-modal dialog to assist in mapping coordinates bidirectionally through the active transform:
 
 ![apply_transform](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/c6f2170f-6e3e-40fc-a41a-0049d3fd8431)
