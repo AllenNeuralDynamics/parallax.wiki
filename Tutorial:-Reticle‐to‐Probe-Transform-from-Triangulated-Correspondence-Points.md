@@ -1,4 +1,4 @@
-_This page is up-to-date as of Parallax version 0.28.2_
+_This page is up-to-date as of Parallax version 0.33.0_
 
 This tutorial walks you through a procedure which is a major _raison dêtre_ for Parallax: establishing a transform from world coordinates (be they headframe, CCF, etc.) to probe coordinates, for an arbitrarily placed probe, without having to manually register correspondence points through probe contact.
 
