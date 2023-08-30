@@ -1,4 +1,4 @@
-_This page is up-to-date as of Parallax version 0.28.2_
+_This page is up-to-date as of Parallax version 0.33.2_
 
 When Parallax first starts up, you'll see the Main Window, shown below.
 
@@ -86,11 +86,28 @@ Clicking the Start button at the bottom-right will initiate the probe [calibrati
 
 Just below the Calibration Panel, you'll find the Transform Panel:
 
-![transform_panel](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/682ec5ef-3cf0-47f8-afa1-8d573dd62bb2)
+![Screenshot from 2023-08-30 15-00-50](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/b0590ba1-865f-4d6e-bd49-08ba79264e3d)
 
 Similar to the Calibration Panel, the Transform Panel allows you to load and save [transforms](transforms) from/into the application. Several transforms can be loaded simultaneously, but only one is active at time (selected from the drop-down menu at the top-left). To generate a new transform, click the "Generate" button. This will launch the [Rigid Body Transform Tool](Rigid-Body-Transform-Tool) - see that page for details on how to generate a transform.
 
-Clicking the Apply button will launch a non-modal dialog to assist in mapping coordinates bidirectionally through the active transform:
+Clicking the "gear" icon will launch the Transform Settings Dialog:
+
+![Screenshot from 2023-08-30 15-02-41](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/c6cb6e62-bbc0-4196-8c35-76251bb32d64)
+
+Here you can view the [transform parameters and metadata](Transforms). Clicking "Export as JSON" will open a file dialog, allowing you to save the parameters as a platform-independent JSON file. The exported data includes:
+
+* name
+* from_cs: the coordinate system we are transforming from
+* to_cs: the coordinate system we are transforming to
+* r_euler: the rotation vector [rx, ry, rz], where ri is the Euler rotation angle about axis i
+* dr_euler: the uncertainty in r_euler, as computed by the "remove one correspondence point and recalculate" method
+* t: the translation vector [tx,ty,tz]
+* dt: the uncertainty in t
+* Rt: the 4x4 matrix combining the rotation matrix and translation vector; dotting this with a 4D homogeneous column vector applies the transform
+* rmse: RMS error over the correspondence points
+* dproj: RMS variation of the projected correspondence points while performing the "remove one point and recalculate" operation
+
+Clicking the "Apply" button will launch a non-modal dialog to assist in mapping coordinates bidirectionally through the active transform:
 
 ![apply_transform](https://github.com/AllenNeuralDynamics/parallax/assets/1569715/c6f2170f-6e3e-40fc-a41a-0049d3fd8431)
 
